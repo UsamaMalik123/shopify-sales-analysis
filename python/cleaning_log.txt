@@ -1,0 +1,10 @@
+[load] Loaded 7431 rows x 19 columns
+[dedupe] Duplicate line-item ids: 0 | Duplicate order numbers: 0 (confirmed 0, no rows dropped)
+[nulls] Flagged 11 rows with missing Product Id, 4 rows with missing Variant Id (kept, not dropped)
+[zip] Re-padded ZIP codes to 5 digits: 766 short codes fixed, 0 remain short
+[city] Standardized CITY from ALL CAPS to Title Case
+[total_check] Rows where Total Price Usd != Subtotal + Tax: 0 / 7431
+[product_type] Relabeled 13 rows from ambiguous "Boy's" to "Kids' Shoes (relabeled from \"Boy's\")" — flagged for review, true category could not be confirmed from Product/Variant Id
+[redundant_cols] Currency has 1 distinct value(s) (all USD), Country has 1 distinct value(s) (all United States) — kept as-is, documented as constant
+[dates] Invoice Date confirmed as datetime, range 2025-03-18 00:00:00 to 2025-03-24 23:56:00
+[final] Row count unchanged: 7431 -> 7431 (no rows dropped, only flagged/fixed)
